@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: rgb(62, 78, 218);
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 100vh;
+}
+#container{
+    justify-items: center;
+    width: 400px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 2px 2px 2px 2px black;
+}
+img{
+    margin-left: 140px;
+    margin-top: 20px;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+#input{
+    margin-left: 30px;
+    justify-self: center;
+    outline: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+button{
+    border-radius: 5px;
+    border: none;
+    box-shadow: 2px 2px 2px 2px black;
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
